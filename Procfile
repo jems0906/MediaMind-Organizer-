@@ -1,0 +1,1 @@
+web: cd client && npx serve -s build -p $PORT
